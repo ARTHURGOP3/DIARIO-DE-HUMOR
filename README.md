@@ -68,6 +68,7 @@ classDiagram
     class Administrador {
         +gerenciarUsuarios() void
     }
+    class PsicologoParceiro
     class RegistroHumor {
         +nivelHumor: Feliz | Neutro | Triste
         +observacao: String?
@@ -88,7 +89,7 @@ classDiagram
 
 </details>
 
-## Defined Scope &amp; Team Roles
+## Defined Scope &amp; Boundaries
 
 | Aspect | Specification (from Official Delivered PTCC Docs) |
 | :--- | :--- |
@@ -96,7 +97,6 @@ classDiagram
 | **Mood Scale** | Strictly `Feliz`, `Neutro`, or `Triste` (optional text note) |
 | **Excluded Scope** | No automated medical/psychological diagnoses, no real-time chat with psychologists, and no native Android/iOS mobile app in MVP |
 | **Planned Stack** | `HTML5`, `CSS3`, `JavaScript`, `PHP` |
-| **Team &amp; Roles** | **Arthur Miguel Pedrozo Silva** (Scrum Master / Back-end) · **Johnathan Wellington Pereira** (Product Owner / DevOps / QA) · **Isabelly Evangelista Gois** (Designer / Front-end) · **Adrielle Maciel de Sena** (Designer UI/UX) · **Eduardo Nobuyuki Ariga** (Back-end) |
 
 > [!NOTE]
 > **Current Phase:** This repository currently holds the official **Module 2 (PTCC)** planning and UML specification. Application source code and tests will be added when **Module 3** implementation begins.
@@ -149,6 +149,7 @@ classDiagram
     class Administrador {
         +gerenciarUsuarios() void
     }
+    class PsicologoParceiro
     class RegistroHumor {
         +nivelHumor: Feliz | Neutro | Triste
         +observacao: String?
@@ -169,7 +170,7 @@ classDiagram
 
 </details>
 
-## Escopo Definido e Equipe
+## Escopo Definido e Fronteiras
 
 | Aspecto | Especificação (Documentos Oficiais Entregues no PTCC) |
 | :--- | :--- |
@@ -177,18 +178,18 @@ classDiagram
 | **Escala de Humor** | Estritamente `Feliz`, `Neutro` ou `Triste` (observação textual opcional) |
 | **Escopo Excluído** | Não emite diagnósticos médicos/psicológicos automáticos, não possui chat em tempo real com psicólogos e não contempla app nativo Android/iOS no MVP |
 | **Stack Prevista** | `HTML5`, `CSS3`, `JavaScript`, `PHP` |
-| **Equipe e Papéis** | **Arthur Miguel Pedrozo Silva** (Scrum Master / Back-end) · **Johnathan Wellington Pereira** (Product Owner / DevOps / QA) · **Isabelly Evangelista Gois** (Designer / Front-end) · **Adrielle Maciel de Sena** (Designer UI/UX) · **Eduardo Nobuyuki Ariga** (Back-end) |
 
 > [!NOTE]
 > **Fase Atual:** Este repositório reúne atualmente a especificação oficial de planejamento e modelagem UML entregue no **Módulo 2 (PTCC)**. O código-fonte e os testes serão adicionados quando a implementação iniciar no **Módulo 3**.
 
-<br/>
+<br/><hr/><br/>
 
-<div align="center">
-  <a href="https://github.com/JohnathanWellPer">
-    <img src="https://img.shields.io/badge/Johnathan_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-  <a href="https://johnathanpereira.com.br/">
-    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
-  </a>
-</div>
+## Team &amp; Contributors / Equipe &amp; Colaboradores
+
+| Member / Integrante | Role / Papel (PTCC) | GitHub |
+| :--- | :--- | :--- |
+| **Arthur Miguel Pedrozo Silva** | Scrum Master · Back-end Developer | [@ARTHURGOP3](https://github.com/ARTHURGOP3) |
+| **Johnathan Wellington Pereira** | Product Owner · DevOps · QA / Test Analyst | [@JohnathanWellPer](https://github.com/JohnathanWellPer) |
+| **Isabelly Evangelista Gois** | Designer · Front-end Developer | [@evangelistaisabellygois](https://github.com/evangelistaisabellygois) |
+| **Adrielle Maciel de Sena** | Designer · UI/UX | [@devdeligrapes](https://github.com/devdeligrapes) |
+| **Eduardo Nobuyuki Ariga** | Back-end Developer | *GitHub: to be added / a adicionar* |
