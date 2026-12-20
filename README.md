@@ -14,6 +14,7 @@
     <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
     <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://muse.ai"><img src="https://img.shields.io/badge/Muse-0088FF?style=for-the-badge&labelColor=0B1220&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA4OEZGIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMy41IDE4LjVWNi41YzAtMS4yIDEuNC0xLjggMi4zLTFMMTIgMTJsNi4yLTYuNWMuOS0uOCAyLjMtLjIgMi4zIDF2MTIiLz48L3N2Zz4%3D" alt="Muse" /></a>
   </p>
   <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>

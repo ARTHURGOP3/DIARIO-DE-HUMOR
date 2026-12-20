@@ -2,6 +2,9 @@
 
 # Changelog do Esboço (`esboco/johnathan-ferias`)
 
+## `20/12/2026` (botão do Muse no `README.md`)
+- Adicionado o botão do **Muse** na linha de ferramentas do `README.md` da branch `esboco/johnathan-ferias` (clicável para `https://muse.ai`, `style=for-the-badge`, `#0088FF`, SVG próprio em traço contínuo `"M"` sem ativo oficial da Meta).
+
 ## `20/12/2026` (auditoria nominal e pendência *About*)
 - Auditoria de nomes, papéis e grafia nos `18` arquivos da branch (`README.md`, `docs/`, `src/`, `tests/`): `0` erros internos de grafia; todos os `5` integrantes e o orientador padronizados.
 - Registrado `IMP11` em `docs/impedimentos.md` e nota em `docs/guia_revisao.md` para correção da descrição *About* de `ARTHURGOP3/DIARIO-DE-HUMOR` pelo Arthur (grafia `"Johanathan"` e omissão de Eduardo; sem edição remota simulada).
