@@ -2,6 +2,11 @@
 
 # Changelog do Esboço (`esboco/johnathan-ferias`)
 
+## `20/12/2026` (alinhamento pós-Trello ao vivo)
+- Invalidado o payload JSON anterior em `docs/trello_sync_plan.md` com aviso explícito de **NÃO APLICAR** após atualização ao vivo do quadro Trello pelo Muse (Agendas 01 e 06 em `Concluído`, Retrospectiva marcada, responsáveis atribuídos) e pasta `Esboço de férias` com log no Drive.
+- Atualizado `IMP04` em `docs/impedimentos.md` para `Mitigado ao vivo em 20/12/2026 (aguarda datas no Módulo 3)`.
+- Mantidos intactos `src/`, `tests/run_tests.php` (`6/6` verdes) e a branch `main` (`f93d356`).
+
 ## `20/12/2026`
 - Criação da branch isolada `esboco/johnathan-ferias` a partir de `main` (`f93d356`), mantendo `main` intacta.
 - Fechamento das cobranças abertas de documentação em `docs/`:
