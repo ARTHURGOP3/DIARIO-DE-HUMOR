@@ -16,3 +16,4 @@
 | `IMP08` | Falha na geração ou formatação de exportação PDF (`US06`) | Médio | Arthur & Johnathan | Preparar formatter HTML/texto limpo desacoplado da biblioteca PDF escolhida. | Previsto |
 | `IMP09` | Falta de verificação automatizada antes de merges na `main` | Médio | Johnathan & Arthur | Executar `php tests/run_tests.php` como critério mínimo antes de abrir PR. | Mitigado no esboço (aguarda aval) |
 | `IMP10` | Sobrecarga ou conflito de agenda acadêmica durante o Módulo 3 | Médio | Toda a equipe | Manter sprints curtas de 2 semanas com metas explícitas e revisão semanal. | Previsto |
+| `IMP11` | Descrição *About* do repositório `ARTHURGOP3/DIARIO-DE-HUMOR` com grafia incorreta (`"Johanathan"`) e omissão de Eduardo | Baixo | Arthur Miguel Pedrozo Silva (dono do repo) | Corrigir a descrição *About* diretamente nas configurações do GitHub quando Arthur revisar o repositório (sem alteração remota simulada pela branch). | Pendente (aguarda ação do Arthur) |

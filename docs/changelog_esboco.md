@@ -2,6 +2,10 @@
 
 # Changelog do Esboço (`esboco/johnathan-ferias`)
 
+## `20/12/2026` (auditoria nominal e pendência *About*)
+- Auditoria de nomes, papéis e grafia nos `18` arquivos da branch (`README.md`, `docs/`, `src/`, `tests/`): `0` erros internos de grafia; todos os `5` integrantes e o orientador padronizados.
+- Registrado `IMP11` em `docs/impedimentos.md` e nota em `docs/guia_revisao.md` para correção da descrição *About* de `ARTHURGOP3/DIARIO-DE-HUMOR` pelo Arthur (grafia `"Johanathan"` e omissão de Eduardo; sem edição remota simulada).
+
 ## `20/12/2026` (alinhamento pós-Trello ao vivo)
 - Invalidado o payload JSON anterior em `docs/trello_sync_plan.md` com aviso explícito de **NÃO APLICAR** após atualização ao vivo do quadro Trello pelo Muse (Agendas 01 e 06 em `Concluído`, Retrospectiva marcada, responsáveis atribuídos) e pasta `Esboço de férias` com log no Drive.
 - Atualizado `IMP04` em `docs/impedimentos.md` para `Mitigado ao vivo em 20/12/2026 (aguarda datas no Módulo 3)`.

@@ -7,7 +7,7 @@ Este esboço vive isolado na branch `esboco/johnathan-ferias`. **A branch `main`
 ## 1. Como revisar sua parte
 | Integrante | Arquivos para Revisar | O que validar / decidir |
 | :--- | :--- | :--- |
-| **Arthur Miguel** (Scrum Master / Back-end) | `docs/documento_acumulativo.md`, `docs/decisoes_tecnicas.md`, `src/us01_*`..`us06_*`, `tests/run_tests.php` | Validar `DEC-01` (classes fora do MVP), `DEC-02` (LGPD), estrutura `src/`/`tests/` e decidir quando abrir PR para `main`. |
+| **Arthur Miguel** (Scrum Master / Back-end) | `docs/documento_acumulativo.md`, `docs/decisoes_tecnicas.md`, `src/us01_*`..`us06_*`, `tests/run_tests.php` | Validar `DEC-01` (classes fora do MVP), `DEC-02` (LGPD), estrutura `src/`/`tests/`, decidir merge na `main` e corrigir a descrição *About* do repo (`"Johanathan"` → `"Johnathan"` e inclusão de Eduardo — `IMP11`). |
 | **Eduardo Nobuyuki** (Back-end) | `docs/documento_acumulativo.md` (equipe e `RF`/`RNF`), `src/us01_*`..`us03_*` | Confirmar papéis de back-end, modelagem de `Usuario`, `RegistroHumor` e `TagContexto`, e apontar ajustes ou inclusões no GitHub. |
 | **Isabelly Evangelista** (Design / Front-end) | `docs/matriz_rastreabilidade.md`, `src/us04_dashboard/`, `src/us05_apoio/` | Validar se os contratos de dados do dashboard (`US04`) e Página de Apoio (`US05`) atendem às telas e à responsividade. |
 | **Adrielle Maciel** (UI/UX) | `docs/trello_sync_plan.md`, `docs/impedimentos.md`, `docs/pesquisa_empirica_dtcc.md` | Conferir divergências do quadro Trello (Sprint 5 / Agenda 08), fluxos de usabilidade (`RNF06`) e perguntas da pesquisa empírica. |
